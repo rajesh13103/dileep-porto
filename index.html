@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dileep Barma — AI Software Engineer & Data Science Enthusiast. B.Tech CSE student at Adithya College of Engineering, Madanapalle." />
+  <title>Dileep Barma · AI Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,600;0,700;1,300&family=Outfit:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Progress bar -->
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Neural canvas background -->
+  <canvas id="neuralCanvas" aria-hidden="true"></canvas>
+
+  <!-- Custom cursor -->
+  <div id="cursorDot" aria-hidden="true"></div>
+  <div id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <header id="navbar" role="banner">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a href="#hero" class="nav-logo" aria-label="Dileep Barma - Home">DB<span class="logo-dot">.</span></a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#courses" class="nav-link" data-section="courses">Courses</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <a href="dileep resume.jpg" download class="btn-resume" aria-label="Download Resume">Resume <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation menu" hidden>
+      <button class="mobile-close" id="mobileClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+      <ul role="list">
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#education" class="mobile-link">Education</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#courses" class="mobile-link">Courses</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+        <li><a href="dileep resume.jpg" download class="mobile-link mobile-resume">Resume ↗</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section id="hero" class="hero-section" aria-label="Introduction">
+      <div class="hero-inner">
+
+        <!-- LEFT -->
+        <div class="hero-left">
+          <div class="eyebrow-badge reveal-hero" id="heroBadge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            B.Tech · CSE · Adithya College Of Engineering · 2025–2029
+          </div>
+
+          <h1 class="hero-name">
+            <span class="name-line1 reveal-hero" id="heroLine1">Dileep</span>
+            <span class="name-line2 reveal-hero" id="heroLine2">Barma</span>
+          </h1>
+
+          <div class="hero-typing reveal-hero" id="heroTyping" aria-live="polite">
+            <span class="typing-arrow">→ </span>
+            <span id="typingTarget"></span><span class="cursor" aria-hidden="true">▋</span>
+          </div>
+
+          <p class="hero-tagline reveal-hero" id="heroTagline">
+            Exploring the intersection of intelligence and innovation.
+          </p>
+
+          <div class="hero-cta reveal-hero" id="heroCta">
+            <a href="dileep resume.jpg" download class="btn btn-primary">
+              <span>View Resume</span>
+              <i class="fa-solid fa-download" aria-hidden="true"></i>
+            </a>
+            <a href="#contact" class="btn btn-ghost smooth-scroll">
+              <span>Let's Connect</span>
+            </a>
+            <a href="#about" class="btn btn-text smooth-scroll">
+              Explore Work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="hero-socials reveal-hero" id="heroSocials">
+            <a href="mailto:barmadileep21@gmail.com" class="social-icon-btn" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/dileep-barma-67286a384?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="social-icon-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/Dileep2310" target="_blank" rel="noopener" class="social-icon-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="tel:+917207474550" class="social-icon-btn" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+
+        <!-- RIGHT BENTO -->
+        <div class="hero-right" aria-label="Quick stats">
+          <div class="bento-grid">
+
+            <div class="bento-card bento-photo reveal-hero" id="bentoPhoto" style="--delay:1000ms">
+              <img src="photo.jpg" alt="Dileep Barma" class="bento-photo-img" loading="eager" />
+              <div class="photo-overlay">
+                <span class="photo-name">Dileep Barma</span>
+                <span class="photo-badge"><span class="pulse-dot" aria-hidden="true"></span>Available for Work</span>
+              </div>
+            </div>
+
+            <div class="bento-card bento-stat reveal-hero" id="bentoStat1" style="--delay:1080ms">
+              <span class="stat-num" data-count="1" data-suffix="">2<sup>nd</sup></span>
+              <span class="stat-label">Year Student</span>
+              <span class="stat-accent stat-indigo" aria-hidden="true"></span>
+            </div>
+
+            <div class="bento-card bento-stat reveal-hero" id="bentoStat2" style="--delay:1160ms">
+              <span class="stat-num cyan" data-count="2" data-suffix="+">0</span>
+              <span class="stat-label">Courses Done</span>
+              <span class="stat-accent stat-cyan" aria-hidden="true"></span>
+            </div>
+
+            <div class="bento-card bento-stat reveal-hero" id="bentoStat3" style="--delay:1240ms">
+              <span class="stat-num emerald" data-count="5" data-suffix="+">0</span>
+              <span class="stat-label">Tech Skills</span>
+              <span class="stat-accent stat-emerald" aria-hidden="true"></span>
+            </div>
+
+            <div class="bento-card bento-location reveal-hero" id="bentoLoc" style="--delay:1320ms">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span class="loc-city">Tirupati, AP</span>
+              <span class="loc-country">India 🇮🇳</span>
+            </div>
+
+            <div class="bento-card bento-status reveal-hero" id="bentoStatus" style="--delay:1400ms">
+              <span class="pulse-dot green" aria-hidden="true"></span>
+              <span class="status-text">Open to Internships</span>
+              <span class="status-sub">2025 – 2029</span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ MARQUEE ═══════════════ -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-content">
+          AI & Data Science ✦ Machine Learning ✦ Ethical Hacking 
+            ✦ Technical Skills ✦ Problem Solving ✦ Communication ✦
+          Adithya College ✦ Madanapalle ✦ Leadership ✦ AI Enthusiast ✦&nbsp;
+        </span>
+        <span class="marquee-content" aria-hidden="true">
+          AI & Data Science ✦ Machine Learning ✦ Ethical Hacking ✦ Technical Skills ✦ Problem Solving ✦ Communication ✦
+          Adithya College ✦ Madanapalle ✦ Leadership ✦ AI Enthusiast ✦&nbsp;
+        </span>
+      </div>
+    </div>
+
+    <!-- ═══════════════ ABOUT ═══════════════ -->
+    <section id="about" class="section about-section" aria-label="About me">
+      <div class="section-bg-number" aria-hidden="true">01</div>
+      <div class="container">
+        <div class="section-label reveal"><span class="label-slash">// </span>about_me</div>
+
+        <div class="about-grid">
+          <!-- Left -->
+          <div class="about-left">
+            <h2 class="about-heading">
+              <span class="reveal">Driven by curiosity.</span>
+              <span class="reveal" style="--delay:0.15s">Powered by <em>intelligence.</em></span>
+            </h2>
+
+            <div class="tag-row reveal" style="--delay:0.25s">
+              <span class="lang-tag">EN</span>
+              <span class="lang-tag">TE</span>
+              <span class="lang-tag">HI</span>
+            </div>
+
+            <div class="tag-row reveal" style="--delay:0.35s">
+              <span class="interest-tag">🤖 AI/ML</span>
+              <span class="interest-tag">🔐 Hacking</span>
+              <span class="interest-tag">💻 Coding</span>
+            </div>
+
+            <div class="about-contact-strip reveal" style="--delay:0.45s">
+              <a href="mailto:barmadileep21@gmail.com" class="contact-chip">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i> barmadileep21@gmail.com
+              </a>
+              <a href="tel:+917207474550" class="contact-chip">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i> +91 7207474550
+              </a>
+              <span class="contact-chip">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i> Tirupati, Andhra Pradesh, India
+              </span>
+            </div>
+          </div>
+
+          <!-- Right -->
+          <div class="about-right">
+            <div class="bio-block reveal">
+              <p>I'm <strong>Dileep Barma</strong>, a motivated AI & Data Science Engineer pursuing my B.Tech in Computer Science Engineering at Adithya College of Engineering, Madanapalle. I'm passionate about leveraging cutting-edge technology to solve real-world problems.</p>
+              <p>My technical focus spans machine learning, data analysis, and innovative problem-solving. I'm eager to contribute my expertise to intelligent systems and collaborative teams advancing the frontiers of AI.</p>
+              <p>Beyond academics, I thrive in environments where creativity meets technology — whether that's building real-time projects, exploring ethical hacking, or collaborating on complex engineering challenges.</p>
+            </div>
+
+            <div class="info-card reveal" style="--delay:0.2s">
+              <div class="info-row">
+                <span class="info-label">FULL NAME</span>
+                <span class="info-value">Dileep Barma</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">DEGREE</span>
+                <span class="info-value">B.Tech CSE (AI & Data Science)</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">INSTITUTE</span>
+                <span class="info-value">Adithya College of Engineering, Madanapalle</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">SESSION</span>
+                <span class="info-value">2025 – 2029</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">LOCATION</span>
+                <span class="info-value">Tirupati, Andhra Pradesh, India</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">EMAIL</span>
+                <span class="info-value"><a href="mailto:barmadileep21@gmail.com">barmadileep21@gmail.com</a></span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">PHONE</span>
+                <span class="info-value"><a href="tel:+917207474550">+91 7207474550</a></span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">STATUS</span>
+                <span class="info-value status-open">Open to Internships</span>
+              </div>
+            </div>
+
+            <div class="about-social-row reveal" style="--delay:0.35s">
+              <a href="https://www.linkedin.com/in/dileep-barma-67286a384?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="btn btn-sm btn-outline"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+              <a href="mailto:barmadileep21@gmail.com" class="btn btn-sm btn-outline"><i class="fa-solid fa-envelope"></i> Email</a>
+              <a href="https://github.com/Dileep2310" target="_blank" rel="noopener" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ EDUCATION ═══════════════ -->
+    <section id="education" class="section education-section" aria-label="Education">
+      <div class="section-bg-number" aria-hidden="true">02</div>
+      <div class="container">
+        <div class="section-label reveal"><span class="label-slash">// </span>education</div>
+        <h2 class="section-heading reveal">Academic Journey</h2>
+
+        <div class="edu-timeline-wrap">
+          <div class="edu-timeline-line" aria-hidden="true"></div>
+
+          <div class="edu-timeline">
+
+            <!-- SSC -->
+            <div class="edu-node reveal" tabindex="0" role="article" aria-label="High School Education">
+              <div class="edu-node-dot" aria-hidden="true"><span></span></div>
+              <div class="edu-card">
+                <div class="edu-card-header">
+                  <span class="edu-year">2023 </span>
+                  <span class="edu-badge edu-badge-dim">Completed</span>
+                </div>
+                <h3 class="edu-degree">High School · 10th Grade</h3>
+                <p class="edu-institute">Sri Govandha Raja Swami TTD High School, Tirupati</p>
+                <div class="edu-score-row">
+                  <div class="edu-ring-wrap">
+                    <svg class="edu-ring" viewBox="0 0 80 80" aria-label="Score: Undergraduate">
+                      <circle class="ring-bg" cx="40" cy="40" r="32" />
+                      <circle class="ring-fill ring-indigo" cx="40" cy="40" r="32" data-pct="80" />
+                    </svg>
+                    <span class="edu-ring-label">SSC</span>
+                  </div>
+                  <div class="edu-score-info">
+                    <span class="edu-score-val">Undergraduate</span>
+                    <span class="edu-score-note">Foundation in Science & Math</span>
+                  </div>
+                  <div class="edu-cert-btn-wrap">
+                    <a href="ssc.jpg" target="_blank" class="edu-cert-btn">
+                     View Certificate
+                       </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Intermediate -->
+            <div class="edu-node reveal" tabindex="0" role="article" aria-label="Intermediate Education" style="--delay:0.15s">
+              <div class="edu-node-dot" aria-hidden="true"><span></span></div>
+              <div class="edu-card">
+                <div class="edu-card-header">
+                  <span class="edu-year">2023 – 2025</span>
+                  <span class="edu-badge edu-badge-dim">Completed</span>
+                </div>
+                <h3 class="edu-degree">Intermediate · MPC</h3>
+                <p class="edu-institute">Sri Chaitanya Jr. MPC College, Tirupati</p>
+                <div class="edu-score-row">
+                  <div class="edu-ring-wrap">
+                    <svg class="edu-ring" viewBox="0 0 80 80" aria-label="Score: Undergraduate">
+                      <circle class="ring-bg" cx="40" cy="40" r="32" />
+                      <circle class="ring-fill ring-cyan" cx="40" cy="40" r="32" data-pct="85" />
+                    </svg>
+                    <span class="edu-ring-label">INTER</span>
+                  </div>
+                  <div class="edu-score-info">
+                    <span class="edu-score-val">Intermediate</span>
+                    <span class="edu-score-note">Mathematics, Physics, Chemistry</span>
+                  </div>
+                  <div class="edu-cert-btn-wrap">
+                    <a href="inter.jpg" target="_blank" class="edu-cert-btn">
+                     View Certificate
+                       </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- B.Tech -->
+            <div class="edu-node edu-node-active reveal" tabindex="0" role="article" aria-label="B.Tech Education" style="--delay:0.3s">
+              <div class="edu-node-dot" aria-hidden="true"><span></span></div>
+              <div class="edu-card edu-card-active">
+                <div class="edu-card-header">
+                  <span class="edu-year">2025 – 2029</span>
+                  <span class="edu-badge edu-badge-active">Currently Pursuing</span>
+                </div>
+                <h3 class="edu-degree">B.Tech · Computer Science Engineering</h3>
+                <p class="edu-institute">Adithya College of Engineering, Madanapalle, AP</p>
+                <p class="edu-spec">Specialization: <em>AI & Data Science</em></p>
+                <div class="edu-score-row">
+                  <div class="edu-ring-wrap">
+                    <svg class="edu-ring" viewBox="0 0 80 80" aria-label="Pursuing B.Tech">
+                      <circle class="ring-bg" cx="40" cy="40" r="32" />
+                      <circle class="ring-fill ring-emerald" cx="40" cy="40" r="32" data-pct="60" />
+                    </svg>
+                    <span class="edu-ring-label">B.Tech</span>
+                  </div>
+                  <div class="edu-score-info">
+                    <span class="edu-score-val" style="color:var(--emerald)">In Progress</span>
+                    <span class="edu-score-note">Bachelor of Technology</span>
+                  </div>
+                  <div class="edu-cert-btn-wrap">
+                    <a href="btech.jpg" target="_blank" class="edu-cert-btn">
+                     View Certificate
+                       </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ SKILLS ═══════════════ -->
+    <section id="skills" class="section skills-section" aria-label="Skills">
+      <div class="section-bg-number" aria-hidden="true">03</div>
+      <div class="container">
+        <div class="section-label reveal"><span class="label-slash">// </span>skills</div>
+        <h2 class="section-heading reveal">Technical Arsenal</h2>
+
+        <!-- Radial rings row -->
+        <div class="skills-rings reveal" style="--delay:0.1s">
+
+          <div class="skill-ring-card">
+            <div class="skill-ring-wrap">
+              <svg class="skill-ring-svg" viewBox="0 0 100 100" aria-label="Technical Skills">
+                <circle class="ring-bg" cx="50" cy="50" r="40" />
+                <circle class="ring-fill ring-indigo" cx="50" cy="50" r="40" data-pct="85" />
+              </svg>
+              <div class="skill-ring-center">
+                <i class="fa-solid fa-gear" aria-hidden="true"></i>
+              </div>
+            </div>
+            <span class="skill-name">Technical Skills</span>
+            <span class="skill-pct">85%</span>
+          </div>
+
+          <div class="skill-ring-card">
+            <div class="skill-ring-wrap">
+              <svg class="skill-ring-svg" viewBox="0 0 100 100" aria-label="Communication">
+                <circle class="ring-bg" cx="50" cy="50" r="40" />
+                <circle class="ring-fill ring-cyan" cx="50" cy="50" r="40" data-pct="80" />
+              </svg>
+              <div class="skill-ring-center">
+                <i class="fa-solid fa-comments" aria-hidden="true"></i>
+              </div>
+            </div>
+            <span class="skill-name">Communication</span>
+            <span class="skill-pct">80%</span>
+          </div>
+
+          <div class="skill-ring-card">
+            <div class="skill-ring-wrap">
+              <svg class="skill-ring-svg" viewBox="0 0 100 100" aria-label="Leadership">
+                <circle class="ring-bg" cx="50" cy="50" r="40" />
+                <circle class="ring-fill ring-emerald" cx="50" cy="50" r="40" data-pct="78" />
+              </svg>
+              <div class="skill-ring-center">
+                <i class="fa-solid fa-users-gear" aria-hidden="true"></i>
+              </div>
+            </div>
+            <span class="skill-name">Leadership</span>
+            <span class="skill-pct">78%</span>
+          </div>
+
+          <div class="skill-ring-card">
+            <div class="skill-ring-wrap">
+              <svg class="skill-ring-svg" viewBox="0 0 100 100" aria-label="Programming Languages">
+                <circle class="ring-bg" cx="50" cy="50" r="40" />
+                <circle class="ring-fill ring-amber" cx="50" cy="50" r="40" data-pct="75" />
+              </svg>
+              <div class="skill-ring-center">
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
+              </div>
+            </div>
+            <span class="skill-name">Programming</span>
+            <span class="skill-pct">75%</span>
+          </div>
+  
+        </div>
+
+        <!-- Bar skills -->
+        <div class="skills-bars reveal" style="--delay:0.2s">
+          <h3 class="skills-sub-heading">Languages & Tools</h3>
+          <div class="bar-skill">
+            <div class="bar-info">
+              <span>C </span><span>80%</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill bar-indigo" data-w="80"></div></div>
+          </div>
+          <div class="bar-skill">
+            <div class="bar-info">
+              <span>Python</span><span>75%</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill bar-cyan" data-w="75"></div></div>
+          </div>
+          <div class="bar-skill">
+            <div class="bar-info">
+              <span>MS Office</span><span>88%</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill bar-amber" data-w="88"></div></div>
+          </div>
+        </div>
+
+        <!-- Soft skills -->
+        <div class="soft-skills-cloud reveal" style="--delay:0.3s">
+          <h3 class="skills-sub-heading">Soft Skills</h3>
+          <div class="soft-pills">
+            <span class="soft-pill">Problem Solving</span>
+            <span class="soft-pill">Management</span>
+            <span class="soft-pill">Coordination</span>
+            <span class="soft-pill">Communication</span>
+            <span class="soft-pill">Teamwork</span>
+            <span class="soft-pill">Leadership</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════ COURSES ═══════════════ -->
+    <section id="courses" class="section courses-section" aria-label="Courses and Certifications">
+      <div class="section-bg-number" aria-hidden="true">04</div>
+      <div class="container">
+        <div class="section-label reveal"><span class="label-slash">// </span>courses</div>
+        <h2 class="section-heading reveal">Courses & Certifications</h2>
+
+        <div class="courses-grid">
+
+          <!-- Ethical Hacking -->
+          <div class="course-flip reveal" tabindex="0" role="article" aria-label="Ethical Hacking course">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-num">01</span>
+                <div class="flip-issuer-icon issuer-indigo"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+                <h3 class="flip-title">Ethical Hacking</h3>
+                <p class="flip-issuer">SKILL UP · Nov 2025</p>
+                <span class="flip-badge"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Verified · Completed</span>
+                <span class="flip-hint">Hover to flip →</span>
+              </div>
+              <div class="flip-back flip-back-indigo">
+                <h3>Ethical Hacking</h3>
+                <p class="flip-back-issuer">SKILL UP</p>
+                <p class="flip-back-desc">Comprehensive course covering penetration testing methodologies, vulnerability assessment, and ethical hacking techniques for real-world security scenarios.</p>
+                <span class="flip-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> Completed: Nov 2025</span>
+                <button class="btn btn-cert" onclick="openCert('cert1.jpg', 'Ethical Hacking — SKILL UP')" aria-label="View Ethical Hacking certificate">View Certificate</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Artificial Intelligence -->
+          <div class="course-flip reveal" tabindex="0" role="article" aria-label="AI Machine Learning course" style="--delay:0.12s">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-num">02</span>
+                <div class="flip-issuer-icon issuer-cyan"><i class="fa-solid fa-brain" aria-hidden="true"></i></div>
+                <h3 class="flip-title">Artificial Intelligence Machine Learning</h3>
+                <p class="flip-issuer">AIML · Dec 2025</p>
+                <span class="flip-badge"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Verified · Completed</span>
+                <span class="flip-hint">Hover to flip →</span>
+              </div>
+              <div class="flip-back flip-back-cyan">
+                <h3>AI Machine Learning</h3>
+                <p class="flip-back-issuer">AIML</p>
+                <p class="flip-back-desc">Advanced AI and machine learning course by AIML covering neural networks, model training, deployment strategies, and intelligent application development.</p>
+                <span class="flip-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> Completed: Dec 2025</span>
+                <button class="btn btn-cert" onclick="openCert('cert2.jpeg', 'AI Machine Learning — AIML')" aria-label="View AI Machine Learning certificate">View Certificate</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ CONTACT ═══════════════ -->
+    <section id="contact" class="section contact-section" aria-label="Contact">
+      <div class="section-bg-number" aria-hidden="true">05</div>
+      <div class="container">
+        <div class="section-label reveal"><span class="label-slash">// </span>contact</div>
+
+        <div class="contact-grid">
+          <!-- Left links -->
+          <div class="contact-left">
+            <h2 class="contact-heading reveal">Let's work<br><em>together.</em></h2>
+            <p class="contact-sub reveal" style="--delay:0.1s">Reach out through any channel below.</p>
+
+            <div class="contact-links reveal" style="--delay:0.2s">
+
+              <a href="mailto:barmadileep21@gmail.com" class="contact-row">
+                <div class="contact-icon-box" style="--ic:var(--primary)"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+                <div class="contact-info">
+                  <span class="contact-channel">Email</span>
+                  <span class="contact-val">barmadileep21@gmail.com</span>
+                </div>
+                <i class="fa-solid fa-arrow-right contact-arrow" aria-hidden="true"></i>
+              </a>
+
+              <a href="tel:+917207474550" class="contact-row">
+                <div class="contact-icon-box" style="--ic:var(--cyan)"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+                <div class="contact-info">
+                  <span class="contact-channel">Phone</span>
+                  <span class="contact-val">+91 7207474550</span>
+                </div>
+                <i class="fa-solid fa-arrow-right contact-arrow" aria-hidden="true"></i>
+              </a>
+
+              <a href="https://www.linkedin.com/in/dileep-barma-67286a384?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="contact-row">
+                <div class="contact-icon-box" style="--ic:var(--emerald)"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></div>
+                <div class="contact-info">
+                  <span class="contact-channel">LinkedIn</span>
+                  <span class="contact-val">linkedin.com/in/dileep-barma</span>
+                </div>
+                <i class="fa-solid fa-arrow-right contact-arrow" aria-hidden="true"></i>
+              </a>
+
+              <a href="https://github.com/Dileep2310" target="_blank" rel="noopener" class="contact-row">
+                <div class="contact-icon-box" style="--ic:var(--amber)"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
+                <div class="contact-info">
+                  <span class="contact-channel">GitHub</span>
+                  <span class="contact-val">github.com/Dileep2310</span>
+                </div>
+                <i class="fa-solid fa-arrow-right contact-arrow" aria-hidden="true"></i>
+              </a>
+
+            </div>
+          </div>
+
+          <!-- Right status card -->
+          <div class="contact-right">
+            <div class="status-card reveal" style="--delay:0.3s">
+              <span class="status-card-label">Current Status</span>
+              <div class="status-card-available">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                Available for Internships
+              </div>
+              <div class="status-divider" aria-hidden="true"></div>
+              <div class="status-card-details">
+                <div class="status-detail-row">
+                  <span class="sd-label">INSTITUTE</span>
+                  <span class="sd-val">Adithya College of Engineering</span>
+                </div>
+                <div class="status-detail-row">
+                  <span class="sd-label">SPECIALIZATION</span>
+                  <span class="sd-val">AI & Data Science</span>
+                </div>
+                <div class="status-detail-row">
+                  <span class="sd-label">LOCATION</span>
+                  <span class="sd-val">Madanapalle, AP</span>
+                </div>
+                <div class="status-detail-row">
+                  <span class="sd-label">SESSION</span>
+                  <span class="sd-val">2025 – 2029</span>
+                </div>
+              </div>
+              <div class="status-divider" aria-hidden="true"></div>
+              <a href="dileep resume.jpg" download class="btn btn-primary btn-full">
+                <i class="fa-solid fa-download" aria-hidden="true"></i> Download Resume
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-rule" aria-hidden="true"></div>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-name">Dileep Barma</span>
+          <span class="footer-tagline"></span>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#about" class="smooth-scroll">About</a>
+          <a href="#education" class="smooth-scroll">Education</a>
+          <a href="#skills" class="smooth-scroll">Skills</a>
+          <a href="#courses" class="smooth-scroll">Courses</a>
+          <a href="#contact" class="smooth-scroll">Contact</a>
+        </nav>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/dileep-barma-67286a384?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:barmadileep21@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://github.com/dileep" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footerYear"></span> . Dileep Barma ·</span>
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+          <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════ CERT MODAL ═══════════════ -->
+  <div id="certModal" class="cert-modal" role="dialog" aria-modal="true" aria-label="Certificate viewer" hidden>
+    <div class="cert-backdrop" id="certBackdrop"></div>
+    <div class="cert-box">
+      <div class="cert-header">
+        <span id="certTitle" class="cert-title"></span>
+        <button id="certClose" class="cert-close" aria-label="Close certificate"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="cert-body" id="certBody">
+        <div class="cert-spinner" id="certSpinner" aria-label="Loading certificate">
+          <div class="spinner-ring"></div>
+        </div>
+        <img id="certImg" class="cert-img" src="" alt="" hidden />
+        <p id="certError" class="cert-error" hidden>Certificate image not found. Place in certs/ folder.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
